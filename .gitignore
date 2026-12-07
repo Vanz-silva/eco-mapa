@@ -1,6 +1,13 @@
 node_modules/
 .env
+.env.*
+!.env.example
 .next/
+.vercel/
 dist/
 *.log
 .DS_Store
+backend/data/*.html
+backend/data/*.kml
+.vercel
+.env*

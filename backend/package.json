@@ -18,7 +18,8 @@
     "geocode:regions": "node scripts/geocode-regions.js",
     "geocode:csv": "node scripts/geocode-csv.js",
     "admin:create": "node scripts/create-admin.js",
-    "setup": "npm run db:generate && npm run db:migrate && npm run db:postgis && npm run db:seed"
+    "setup": "npm run db:generate && npm run db:migrate && npm run db:postgis && npm run db:seed",
+    "postinstall": "prisma generate"
   },
   "dependencies": {
     "@prisma/client": "~6.2.1",
