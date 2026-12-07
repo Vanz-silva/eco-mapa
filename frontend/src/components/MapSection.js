@@ -9,7 +9,7 @@ import ResultsList from './ResultsList';
 import PointCard from './PointCard';
 import EcoLoader from './EcoLoader';
 
-// Leaflet depende do navegador: carregamento tardio, sem SSR.
+// Os mapas (Google ou OpenStreetMap) dependem do navegador: carregamento tardio, sem SSR.
 const CollectionMap = dynamic(() => import('./CollectionMap'), { ssr: false, loading: () => <EcoLoader /> });
 
 export default function MapSection({ data, filters, regions, search, selected, onSelect, userPos, notice, focus, onLocate, locating, emptyMessage }) {

@@ -199,3 +199,14 @@ a:hover > .admin-stat { transform: translateY(-3px); box-shadow: 0 8px 26px rgba
 .eco-map-fallback strong { color: var(--text); font-size: 1.1rem; }
 .eco-map-fallback code { color: var(--cyan); }
 .eco-map .gm-style { font-family: inherit; }
+
+/* Mapa gratuito (OpenStreetMap/Leaflet), usado quando o Google Maps não está disponível */
+.eco-map--osm.leaflet-container { background: var(--bg2); font-family: inherit; }
+/* Os blocos do OSM são claros: inverter as cores deixa o mapa escuro, no tema do site */
+.eco-map--osm .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.9) contrast(.9) saturate(.55); }
+.eco-map--osm .leaflet-control-zoom { border: 1px solid var(--border); box-shadow: 0 0 18px rgba(139, 92, 246, .25); }
+.eco-map--osm .leaflet-control-zoom a { background: var(--card); color: var(--text); border-color: var(--border); }
+.eco-map--osm .leaflet-control-zoom a:hover { background: var(--bg2); color: var(--cyan); }
+.eco-map--osm .leaflet-control-attribution { background: rgba(5, 11, 22, .75); color: var(--muted); }
+.eco-map--osm .leaflet-control-attribution a { color: var(--cyan); }
+.eco-map--osm .eco-pin-wrap, .eco-map--osm .eco-cluster-wrap { background: transparent; border: 0; }
